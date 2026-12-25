@@ -1,0 +1,32 @@
+# Frontend
+node_modules/
+.angular/
+dist/
+.next/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Data and models
+*.pdf
+*.csv
+*.xlsx
+*.sql
+*.pkl
+*.pt
+*.safetensors
+uploads/
+cvs/
+
+# IDE
+.idea/
+.vscode/
